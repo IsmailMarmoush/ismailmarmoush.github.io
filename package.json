@@ -30,7 +30,7 @@
     "@types/node": "^22.15.21",
     "@types/prismjs": "^1.26.5",
     "@vitejs/plugin-vue": "^5.2.4",
-    "@volar/vue-language-server": "^0.40.13",
+    "@volar/vue-language-server": "^1.6.5",
     "@vue/language-server": "^3.3.14",
     "@vue/runtime-core": "^3.5.14",
     "gh-pages": "^6.3.0",
